@@ -1,0 +1,1 @@
+Sorry, no Wiki at the moment. But see the Docs under [https://akesseler.github.io/Plexdata.ArgumentParser/](https://akesseler.github.io/Plexdata.ArgumentParser/) for an introduction.
