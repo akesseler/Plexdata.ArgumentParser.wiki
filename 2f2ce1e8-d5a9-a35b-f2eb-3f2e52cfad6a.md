@@ -7,13 +7,15 @@ The <a href="dbce7157-ffac-fbf8-60c8-dd368f8e2238">OptionParameterAttribute</a> 
 ## Properties
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="ab6ad0cc-ae7e-6fb0-cfa2-93927f397a72">BriefLabel</a></td><td>
 Sets and gets the label to be used as brief label for this parameter but without any prefix.
- (Inherited from <a href="0ca39e10-f04e-9ef0-75ee-06c76dacbd2e">ParameterObjectAttribute</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="3dd44e51-da61-4993-4a10-54f0f8217504">Dependencies</a></td><td> **Obsolete. **
+ (Inherited from <a href="0ca39e10-f04e-9ef0-75ee-06c76dacbd2e">ParameterObjectAttribute</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="a85c26d7-f7e2-6e15-3b8a-27565f46bea9">DefaultValue</a></td><td>
+Sets and gets the default value of an optional parameter.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="3dd44e51-da61-4993-4a10-54f0f8217504">Dependencies</a></td><td> **Obsolete. **
 Sets and gets the dependencies of this parameter.
  (Inherited from <a href="0ca39e10-f04e-9ef0-75ee-06c76dacbd2e">ParameterObjectAttribute</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="67c9afa2-b0c0-4dd3-5546-04ad41be5a01">DependencyList</a></td><td>
 Sets and gets a comma separated list of property names that depending on this attribute.
  (Inherited from <a href="0ca39e10-f04e-9ef0-75ee-06c76dacbd2e">ParameterObjectAttribute</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="c80fe8ce-d5a9-92c9-41a4-f9c4c677d2e1">DependencyType</a></td><td>
 Sets and gets the type of the dependencies that are referenced by property <a href="67c9afa2-b0c0-4dd3-5546-04ad41be5a01">DependencyList</a>.
- (Inherited from <a href="0ca39e10-f04e-9ef0-75ee-06c76dacbd2e">ParameterObjectAttribute</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="be5255e9-de47-44e7-b31b-b9d5cf2654c7">IsBriefLabel</a></td><td>
+ (Inherited from <a href="0ca39e10-f04e-9ef0-75ee-06c76dacbd2e">ParameterObjectAttribute</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="30ad8764-b85f-6b4b-89fd-ff185ba2972c">HasDefaultValue</a></td><td>
+Determines the state of default value usage.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="be5255e9-de47-44e7-b31b-b9d5cf2654c7">IsBriefLabel</a></td><td>
 Convenient getter to determine if the brief label is valid or not.
  (Inherited from <a href="0ca39e10-f04e-9ef0-75ee-06c76dacbd2e">ParameterObjectAttribute</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="577af667-87b0-aafe-2476-19201f85948c">IsDependencies</a></td><td>
 Convenient getter to determine if the dependency feature is used or not.
