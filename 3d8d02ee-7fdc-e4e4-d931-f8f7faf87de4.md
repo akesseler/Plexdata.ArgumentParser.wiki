@@ -3,7 +3,7 @@
 
 Convenient method to test if a particular type is supported.
 
-**Namespace:**&nbsp;<a href="0db2bd3e-e75c-9d0a-fcf3-a91e4c29b4f1">Plexdata.ArgumentParser.Converters</a><br />**Assembly:**&nbsp;Plexdata.ArgumentParser.NET (in Plexdata.ArgumentParser.NET.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="0db2bd3e-e75c-9d0a-fcf3-a91e4c29b4f1">Plexdata.ArgumentParser.Converters</a><br />**Assembly:**&nbsp;Plexdata.ArgumentParser.NET (in Plexdata.ArgumentParser.NET.dll) Version: 1.0.4
 
 ## Syntax
 
