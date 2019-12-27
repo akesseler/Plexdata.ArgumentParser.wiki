@@ -9,9 +9,7 @@ The <a href="dbce7157-ffac-fbf8-60c8-dd368f8e2238">OptionParameterAttribute</a> 
 Sets and gets the label to be used as brief label for this parameter but without any prefix.
  (Inherited from <a href="0ca39e10-f04e-9ef0-75ee-06c76dacbd2e">ParameterObjectAttribute</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="a85c26d7-f7e2-6e15-3b8a-27565f46bea9">DefaultValue</a></td><td>
 Sets and gets the default value of an optional parameter.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="4bc9e5e6-550d-9986-75af-a53626487780">Delimiter</a></td><td>
-Sets and gets the delimiter to be used to split the value of a parameter.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="3dd44e51-da61-4993-4a10-54f0f8217504">Dependencies</a></td><td> **Obsolete. **
-Sets and gets the dependencies of this parameter.
- (Inherited from <a href="0ca39e10-f04e-9ef0-75ee-06c76dacbd2e">ParameterObjectAttribute</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="67c9afa2-b0c0-4dd3-5546-04ad41be5a01">DependencyList</a></td><td>
+Sets and gets the delimiter to be used to split the value of a parameter.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="67c9afa2-b0c0-4dd3-5546-04ad41be5a01">DependencyList</a></td><td>
 Sets and gets a comma separated list of property names that depending on this attribute.
  (Inherited from <a href="0ca39e10-f04e-9ef0-75ee-06c76dacbd2e">ParameterObjectAttribute</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="c80fe8ce-d5a9-92c9-41a4-f9c4c677d2e1">DependencyType</a></td><td>
 Sets and gets the type of the dependencies that are referenced by property <a href="67c9afa2-b0c0-4dd3-5546-04ad41be5a01">DependencyList</a>.

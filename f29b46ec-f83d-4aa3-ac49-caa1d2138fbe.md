@@ -3,7 +3,7 @@
 
 Fixes the help processor setting.
 
-**Namespace:**&nbsp;<a href="73ec3643-7b23-c156-b7b7-8959eb023485">Plexdata.ArgumentParser.Processors</a><br />**Assembly:**&nbsp;Plexdata.ArgumentParser.NET (in Plexdata.ArgumentParser.NET.dll) Version: 1.0.4
+**Namespace:**&nbsp;<a href="73ec3643-7b23-c156-b7b7-8959eb023485">Plexdata.ArgumentParser.Processors</a><br />**Assembly:**&nbsp;Plexdata.ArgumentParser.NET (in Plexdata.ArgumentParser.NET.dll) Version: 1.0.5
 
 ## Syntax
 
