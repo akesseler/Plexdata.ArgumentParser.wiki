@@ -3,7 +3,7 @@
 
 Convenient method to test if a particular type is supported.
 
-**Namespace:**&nbsp;<a href="0db2bd3e-e75c-9d0a-fcf3-a91e4c29b4f1">Plexdata.ArgumentParser.Converters</a><br />**Assembly:**&nbsp;Plexdata.ArgumentParser.NET (in Plexdata.ArgumentParser.NET.dll) Version: 1.0.5
+**Namespace:**&nbsp;<a href="0db2bd3e-e75c-9d0a-fcf3-a91e4c29b4f1">Plexdata.ArgumentParser.Converters</a><br />**Assembly:**&nbsp;Plexdata.ArgumentParser.NET (in Plexdata.ArgumentParser.NET.dll) Version: 1.0.6
 
 ## Syntax
 
@@ -16,10 +16,10 @@ public static bool IsSupportedType(
 
 
 #### Parameters
-&nbsp;<dl><dt>type</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_blank">System.Type</a><br />The type to be checked.</dd></dl>
+&nbsp;<dl><dt>type</dt><dd>Type: System.Type<br />The type to be checked.</dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />True if provided type is supported, otherwise false.
+Type: Boolean<br />True if provided type is supported, otherwise false.
 
 ## Remarks
 This convenient method allows to test if a particular type is supported or not.
