@@ -5,7 +5,7 @@ The <a href="d7079d10-549e-ebd9-c40d-118ad4a4d5ee">HelpGeneratorException</a> ty
 
 
 ## Fields
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td>_HResult</td><td> (Inherited from Exception.)</td></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td>_message</td><td> (Inherited from Exception.)</td></tr></table>&nbsp;
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td>_HResult</td><td> (Inherited from <a href="https://docs.microsoft.com/dotnet/api/system.exception" target="_blank">Exception</a>.)</td></tr><tr><td>![Protected field](media/protfield.gif "Protected field")</td><td>_message</td><td> (Inherited from <a href="https://docs.microsoft.com/dotnet/api/system.exception" target="_blank">Exception</a>.)</td></tr></table>&nbsp;
 <a href="#helpgeneratorexception-fields">Back to Top</a>
 
 ## See Also

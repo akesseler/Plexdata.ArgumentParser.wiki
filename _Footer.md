@@ -1,5 +1,5 @@
 ﻿Plexdata Argument Parser
 
 
-<p><a href='http://www.plexdata.de/' target='_blank'>Copyright &#169; 2020 - plexdata.de</a></p>
+<p><a href='http://www.plexdata.de/' target='_blank'>Copyright &#169; 2022 - plexdata.de</a></p>
 

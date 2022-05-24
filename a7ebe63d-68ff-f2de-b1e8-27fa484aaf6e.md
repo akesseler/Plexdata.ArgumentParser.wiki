@@ -3,7 +3,7 @@
 
 Converts the value into a string.
 
-**Namespace:**&nbsp;<a href="0db2bd3e-e75c-9d0a-fcf3-a91e4c29b4f1">Plexdata.ArgumentParser.Converters</a><br />**Assembly:**&nbsp;Plexdata.ArgumentParser.NET (in Plexdata.ArgumentParser.NET.dll) Version: 1.0.6
+**Namespace:**&nbsp;<a href="0db2bd3e-e75c-9d0a-fcf3-a91e4c29b4f1">Plexdata.ArgumentParser.Converters</a><br />**Assembly:**&nbsp;Plexdata.ArgumentParser.NET (in Plexdata.ArgumentParser.NET.dll) Version: 1.0.7
 
 ## Syntax
 
@@ -16,10 +16,10 @@ private static Object ToStringSimple(
 
 
 #### Parameters
-&nbsp;<dl><dt>value</dt><dd>Type: System.String<br />The value to convert.</dd></dl>
+&nbsp;<dl><dt>value</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />The value to convert.</dd></dl>
 
 #### Return Value
-Type: Object<br />The converted value.
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank">Object</a><br />The converted value.
 
 ## Remarks
 This method converts the *value* into a string. All escaped double-quotes are removed if the value contains them.

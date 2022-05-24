@@ -3,7 +3,7 @@
 
 Sets and Gets the assigned caption string.
 
-**Namespace:**&nbsp;<a href="73ec3643-7b23-c156-b7b7-8959eb023485">Plexdata.ArgumentParser.Processors</a><br />**Assembly:**&nbsp;Plexdata.ArgumentParser.NET (in Plexdata.ArgumentParser.NET.dll) Version: 1.0.6
+**Namespace:**&nbsp;<a href="73ec3643-7b23-c156-b7b7-8959eb023485">Plexdata.ArgumentParser.Processors</a><br />**Assembly:**&nbsp;Plexdata.ArgumentParser.NET (in Plexdata.ArgumentParser.NET.dll) Version: 1.0.7
 
 ## Syntax
 
@@ -14,7 +14,7 @@ public string Caption { get; set; }
 
 
 #### Property Value
-Type: String<br />The assigned caption string.
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">String</a><br />The assigned caption string.
 
 ## Remarks
 This property sets and gets the assigned caption string.

@@ -3,7 +3,7 @@
 
 Fixes the help processor setting.
 
-**Namespace:**&nbsp;<a href="73ec3643-7b23-c156-b7b7-8959eb023485">Plexdata.ArgumentParser.Processors</a><br />**Assembly:**&nbsp;Plexdata.ArgumentParser.NET (in Plexdata.ArgumentParser.NET.dll) Version: 1.0.6
+**Namespace:**&nbsp;<a href="73ec3643-7b23-c156-b7b7-8959eb023485">Plexdata.ArgumentParser.Processors</a><br />**Assembly:**&nbsp;Plexdata.ArgumentParser.NET (in Plexdata.ArgumentParser.NET.dll) Version: 1.0.7
 
 ## Syntax
 
@@ -28,4 +28,4 @@ This method fixes the help processor setting if necessary.
 
 
 #### Reference
-<a href="ef855c60-9964-ae85-c48d-16eab96a43dc">HelpProcessor(TInstance) Class</a><br /><a href="73ec3643-7b23-c156-b7b7-8959eb023485">Plexdata.ArgumentParser.Processors Namespace</a><br />
+<a href="ef855c60-9964-ae85-c48d-16eab96a43dc">HelpProcessor(TInstance) Class</a><br /><a href="73ec3643-7b23-c156-b7b7-8959eb023485">Plexdata.ArgumentParser.Processors Namespace</a><br /><a href="83518c61-5bc5-afdd-5f55-e4be0ec5d7fd">HelpProcessor(TInstance).GetBriefLabelsCaption(ParameterObjectAttribute, String)</a><br />
